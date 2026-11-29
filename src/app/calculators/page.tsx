@@ -10,6 +10,8 @@ import {
   Percent,
   CheckCircle2,
   AlertCircle,
+  ShieldCheck,
+  BookOpen,
 } from 'lucide-react';
 import { formatCurrencyINR, formatNumberINR } from '@/lib/utils';
 import AdSenseBanner from '@/components/AdSenseBanner';
@@ -795,6 +797,82 @@ export default function CalculatorsPage() {
               </div>
             </div>
           )}
+        </div>
+
+        {/* PropTech Statutory Calculator Methodology & Legal Framework */}
+        <div className="mt-12 bg-white rounded-3xl border border-charcoal-200 p-6 sm:p-10 shadow-sm">
+          <div className="flex items-center gap-2 mb-2 text-forest-900 font-bold text-xs uppercase tracking-wider">
+            <ShieldCheck className="w-4 h-4 text-emerald-600" />
+            <span>Statutory Mathematical Standards &amp; Regulatory Framework (2026)</span>
+          </div>
+          <h3 className="font-serif text-xl sm:text-2xl font-black text-forest-950 mb-4">
+            How EstateOS Computational Models Calculate Mortgage, Taxation &amp; Space Metrics
+          </h3>
+          <p className="text-xs sm:text-sm text-charcoal-600 leading-relaxed mb-8">
+            Unlike generic web calculators that use oversimplified formulas, EstateOS calculations adhere strictly to Reserve Bank of India (RBI) prudential housing guidelines, Central Board of Direct Taxes (CBDT) circle valuation norms under Section 50C, and RERA Section 2(k) carpet area statutory mandates.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="p-5 rounded-2xl bg-slate-50 border border-charcoal-200">
+              <h4 className="font-serif font-bold text-sm text-forest-950 mb-2 flex items-center gap-1.5">
+                <BookOpen className="w-4 h-4 text-forest-700" />
+                <span>1. Mortgage FOIR &amp; LTV Prudential Limits</span>
+              </h4>
+              <p className="text-xs text-charcoal-700 leading-relaxed mb-2">
+                Under RBI Circular DBOD.BP.BC.No. 42/08.12.015/2014-15, commercial banks determine home loan eligibility based on the Fixed Obligation to Income Ratio (FOIR). For net monthly incomes up to ₹50,000, standard FOIR is 40%–45%; for higher income brackets (&gt;₹1,00,000), banks allow up to 50%–55%.
+              </p>
+              <ul className="text-xs text-charcoal-600 space-y-1 list-disc pl-4">
+                <li>Loan amounts ≤ ₹30 Lakhs: Maximum LTV permitted is 90%.</li>
+                <li>Loan amounts ₹30L to ₹75 Lakhs: Maximum LTV capped at 80%.</li>
+                <li>Loan amounts &gt; ₹75 Lakhs: Maximum LTV capped at 75%.</li>
+              </ul>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-slate-50 border border-charcoal-200">
+              <h4 className="font-serif font-bold text-sm text-forest-950 mb-2 flex items-center gap-1.5">
+                <BookOpen className="w-4 h-4 text-forest-700" />
+                <span>2. RERA Section 2(k) Carpet Area Standardization</span>
+              </h4>
+              <p className="text-xs text-charcoal-700 leading-relaxed mb-2">
+                The Real Estate (Regulation and Development) Act 2016 strictly prohibits charging buyers on arbitrary &quot;super built-up area&quot; without declaring net usable carpet area.
+              </p>
+              <ul className="text-xs text-charcoal-600 space-y-1 list-disc pl-4">
+                <li>Includes: Net usable floor area of an apartment + internal partition walls.</li>
+                <li>Excludes: External walls, service shafts, balconies, terraces, and common areas.</li>
+                <li>Loading Factor: Typically 20%–30% in modern multi-storey group housing developments.</li>
+              </ul>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-slate-50 border border-charcoal-200">
+              <h4 className="font-serif font-bold text-sm text-forest-950 mb-2 flex items-center gap-1.5">
+                <BookOpen className="w-4 h-4 text-forest-700" />
+                <span>3. Stamp Duty &amp; Section 50C Safe Harbor (10%)</span>
+              </h4>
+              <p className="text-xs text-charcoal-700 leading-relaxed mb-2">
+                Under Section 50C of the Income Tax Act 1961, if the stamp duty circle valuation exceeds the actual sale consideration by more than 10%, the circle rate is legally deemed the sale price for capital gains computation.
+              </p>
+              <ul className="text-xs text-charcoal-600 space-y-1 list-disc pl-4">
+                <li>In UP, female sole/first buyers receive a 1% stamp rebate capped at ₹10,000.</li>
+                <li>Registration fee in Uttar Pradesh is 1% capped at a maximum of ₹20,000.</li>
+              </ul>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-slate-50 border border-charcoal-200">
+              <h4 className="font-serif font-bold text-sm text-forest-950 mb-2 flex items-center gap-1.5">
+                <BookOpen className="w-4 h-4 text-forest-700" />
+                <span>4. Net Rental Yield vs Gross Yield Formula</span>
+              </h4>
+              <p className="text-xs text-charcoal-700 leading-relaxed mb-2">
+                Gross rental yield only calculates annual rent against property price. True institutional investors measure Net Rental Yield:
+              </p>
+              <div className="p-2 rounded bg-white text-[11px] font-mono text-charcoal-800 border border-charcoal-200">
+                Net Yield = [(Annual Rent - Maintenance - Property Tax - Vacancy Factor) / Total Purchase Cost] × 100
+              </div>
+              <p className="text-[11px] text-charcoal-500 mt-2">
+                Residential yields in NCR / Western UP range between 2.5%–4.2%, whereas grade-A commercial assets average 7.5%–9.5%.
+              </p>
+            </div>
+          </div>
         </div>
 
         {/* AdSense Placement */}
