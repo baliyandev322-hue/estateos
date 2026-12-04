@@ -3,11 +3,11 @@ const prisma = new PrismaClient();
 
 async function run() {
   const org = await prisma.organization.findUnique({
-    where: { slug: 'estateos-regional-desk' }
+    where: { slug: 'mayank-chaudhary-shivya-residency-meerut' }
   });
 
   if (!org) {
-    throw new Error('Organization estateos-regional-desk not found');
+    throw new Error('Organization mayank-chaudhary-shivya-residency-meerut not found');
   }
 
   const slug = 'new-tirupati-enclave-residential-plots-daurala-outer-ring-road-meerut';
