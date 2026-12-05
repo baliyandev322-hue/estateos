@@ -5,21 +5,21 @@ async function run() {
   const org = await prisma.organization.upsert({
     where: { slug: 'mayank-chaudhary-shivya-residency-meerut' },
     update: {
-      name: 'Mayank Chaudhary (Shivya Residency)',
+      name: 'Mayank Chaudhary',
       phone: '8476010972',
       city: 'Meerut',
       state: 'Uttar Pradesh',
-      description: 'Official developer & sales desk for Shivya Residency — MDA Approved & Section 143 Residential Plots near NH-58 Siwaya Toll Plaza / Modipuram-Daurala Toll, Meerut.',
+      description: 'Official developer & sales desk for premium MDA Approved & Section 143 Residential Plots across NH-58, Modipuram, Siwaya Toll Plaza & Daurala Outer Ring Road, Meerut.',
       isVerified: true
     },
     create: {
-      name: 'Mayank Chaudhary (Shivya Residency)',
+      name: 'Mayank Chaudhary',
       slug: 'mayank-chaudhary-shivya-residency-meerut',
       type: 'DEVELOPER',
       phone: '8476010972',
       city: 'Meerut',
       state: 'Uttar Pradesh',
-      description: 'Official developer & sales desk for Shivya Residency — MDA Approved & Section 143 Residential Plots near NH-58 Siwaya Toll Plaza / Modipuram-Daurala Toll, Meerut.',
+      description: 'Official developer & sales desk for premium MDA Approved & Section 143 Residential Plots across NH-58, Modipuram, Siwaya Toll Plaza & Daurala Outer Ring Road, Meerut.',
       isVerified: true
     }
   });
